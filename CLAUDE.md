@@ -186,3 +186,7 @@ page load and no report fetches.
   No `dev` branch.
 - Never commit `.browser-profile/`, `cache/`, or `out/`. Already gitignored — verify with
   `git diff --cached` before committing.
+
+## Git
+
+Branch model: `main-only`. Repo: `batky-ai/carvana-scraper`. `main` is the only long-lived branch.
