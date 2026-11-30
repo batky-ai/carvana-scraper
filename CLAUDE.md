@@ -1,13 +1,3 @@
-<!-- pull-before-work: v1 -->
-> **Pull before any edit.** First action after entering this repo, every session:
-> ```bash
-> git fetch --prune origin
-> git pull --rebase origin "$(git branch --show-current)"
-> git log --oneline HEAD..@{u} || true   # commits you don't have locally
-> git log --oneline @{u}..HEAD || true   # commits not yet pushed
-> ```
-> If the branch has diverged or has no upstream, **stop and surface it** before editing — do not auto-merge, force-push, or cherry-pick blindly.
-
 # Carvana Scraper — Agent Instructions
 
 > **Personal project — NOT client work.** Evan's own used-car purchase research. No deploy
